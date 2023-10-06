@@ -1,0 +1,1 @@
+![Diagrama de clase del la evaluación de la clase ](https://www.blogger.com/blog/post/edit/5731737311380372665/430716151119080254)
